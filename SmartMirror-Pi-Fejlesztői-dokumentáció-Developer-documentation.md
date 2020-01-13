@@ -59,10 +59,17 @@ Ez a szkript egy képet készít el a kamera segítségével. A szkript első é
 * `-t 3000` 3000 ms késleltetéssel készíti a képet
 * `-vf` vertikális tükrözés (igény esetén, próba miatt volt)
 * `-st` fehér színek jobb kezelését szolgálja
-* `-br 50` a fényességet 50%-kal növeli, ezáltal nem lesz sötét a kép
+* `-br 50` a fényességet 50%-kal növeli, ezáltal nem lesz sötét a kép, mivel a sötét kép sok fejfájást okozott a fejlesztés során
 * `-n` megszünteti az előnézeti képet, így az kis időre sem villan fel
 * a parancs végén pedig a kép mentési helyét kell megadni  
 #### jpgremove.sh
 Ezen szkript működése rendkívül egyszerű. Mindössze annyi a feladata, hogy a képrögzítéskor készült _tmp.jpg_ két véglegesen törli.
 #### probakill.sh
 A szkriptek közül talán a legösszetettebb. A feladata, hogy amikor nincs mozgás addig leállítsa a MagicMirror programot. Ehhez azt használja ki a szkript, hogy ha az _electron_ folyamatok leállnak, akkor a MagicMirror is. A szkript először lekérdezi az _electron_ folyamatszámait: `s= pidof electron`. Ezt követően az így kapott sztringet egy tömbbe darabolja össze: `IFS=' ' read -ra tomb <<< "$s"`. Ezt követően egy for ciklus segítségével a szkript végigmegy a tömbön és a `kill` paranccsal leállítja a folyamatot. A szkript végén pedig a MagicMirror program is leáll ideiglenesen.
+### Adatbázis
+A program egy adatbázisba is tárol információkat. Az adatbázis-kezeléshez egy _sqlite _ adatbázist használ. Az adatbázis egy táblás, mely tábla három mezőt tartalmaz. A program menti az okostükör működési idejeit. A három mező: bekapcsolási idő, kikapcsolási idő és a posztolt képek száma. Az adatbázist a _dbcreate.py_ programmal hoztuk létre. Az adatbázisból a konzolra a _dbread.py_ programmal lehet kiírni az adatokat. Vizuálisabb megjelenítést biztosít azonban, ha feltöltjük az adatbázist az [sqliteonline.com](https://sqliteonline.com/) weboldalra. Itt lehet az adatokat kezelni is akár és vissza kiexportálni az új adatbázist.
+
+## Összeépítés
+
+## Összegzés
+Összegzésként, nagyon sok új és hasznos tudásra tettünk szert a fejlesztés során, melyet reméljük a jövőben is minél többször hasznosítani tudunk. A projekt továbbá hasznos volt olyan szempontból is, hogy felnyitotta a szemünket, hogy az egyre kisebb gépek is képesek/képesek lesznek olyan teljesítményre mint a nagy társaik. Reméljük a projektünk sokaknak elnyeri majd a tetszését, esetleg más is kedvet kap a megvalósításhoz.
