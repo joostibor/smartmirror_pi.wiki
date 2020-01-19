@@ -70,6 +70,13 @@ A szkriptek közül talán a legösszetettebb. A feladata, hogy amikor nincs moz
 A program egy adatbázisba is tárol információkat. Az adatbázis-kezeléshez egy _sqlite _ adatbázist használ. Az adatbázis egy táblás, mely tábla három mezőt tartalmaz. A program menti az okostükör működési idejeit. A három mező: bekapcsolási idő, kikapcsolási idő és a posztolt képek száma. Az adatbázist a _dbcreate.py_ programmal hoztuk létre. Az adatbázisból a konzolra a _dbread.py_ programmal lehet kiírni az adatokat. Vizuálisabb megjelenítést biztosít azonban, ha feltöltjük az adatbázist az [sqliteonline.com](https://sqliteonline.com/) weboldalra. Itt lehet az adatokat kezelni is akár és vissza kiexportálni az új adatbázist.
 
 ## Összeépítés
+A projekt záróakkordjaként következhetett a fizikai összeépítése a részegységeknek. Erre nem szeretnék annyira részletesen kitérni, mivel úgy gondolom ez a dolog kevésbé informatikai része. Így nagyvonalakban, amit érdemes tudni:
+* a szenzorok és érzékelők a tükörlap felett, elől kaptak helyet
+* a tükör oldalán lehetőség van az USB portokhoz hozzáférni
+* tükörlapként reflexiós üveget használtunk
+![MMirror Előlap](https://scontent.fbud5-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/83022708_492492254785550_3949214130795184128_n.jpg?_nc_cat=107&_nc_ohc=zSvtf3-FYoYAX_MWtr2&_nc_ht=scontent.fbud5-1.fna&_nc_tp=1002&oh=c5411f15368f512b496741866903b99d&oe=5E8E33EB)
+![MM Bekapcsolás után](https://scontent.fbud5-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/82781140_802596330208146_6748116877328777216_n.jpg?_nc_cat=101&_nc_ohc=B9VnWepqjuUAX9NXfId&_nc_ht=scontent.fbud5-1.fna&_nc_tp=1002&oh=fd5b2cc4b68101d5605b14ed73c39cf4&oe=5E9940ED)
+![MM Hátulról](https://scontent.fbud5-1.fna.fbcdn.net/v/t1.15752-9/83984406_2670713636378730_6080403570522324992_n.jpg?_nc_cat=109&_nc_ohc=lri2C9TNwVkAX9KCM66&_nc_ht=scontent.fbud5-1.fna&oh=88bf0e864f78918b9c5e7838d87d5744&oe=5E8FBD66)
 
 ## Összegzés
 Összegzésként, nagyon sok új és hasznos tudásra tettünk szert a fejlesztés során, melyet reméljük a jövőben is minél többször hasznosítani tudunk. A projekt továbbá hasznos volt olyan szempontból is, hogy felnyitotta a szemünket, hogy az egyre kisebb gépek is képesek/képesek lesznek olyan teljesítményre mint a nagy társaik. Reméljük a projektünk sokaknak elnyeri majd a tetszését, esetleg más is kedvet kap a megvalósításhoz.
